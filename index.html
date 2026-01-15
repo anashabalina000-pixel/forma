@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Заявка</title>
+</head>
+<body>
+
+<h2>Заявка на консультацию</h2>
+
+<form action="ТВОЙ_PRODUCTION_WEBHOOK_URL" method="POST">
+  <!-- Имя -->
+  <label>Имя:</label><br>
+  <input type="text" name="first_name" placeholder="Введите имя" required><br><br>
+
+  <!-- Фамилия -->
+  <label>Фамилия:</label><br>
+  <input type="text" name="last_name" placeholder="Введите фамилию" required><br><br>
+
+  <!-- Телефон -->
+  <label>Телефон:</label><br>
+  <input type="tel" name="phone" placeholder="+7..." required><br><br>
+
+  <!-- Email -->
+  <label>Email:</label><br>
+  <input type="email" name="email" placeholder="example@mail.com"><br><br>
+
+  <!-- Выбор услуги -->
+  <label>Услуга:</label><br>
+  <select name="service" required>
+    <option value="">Выберите услугу</option>
+    <option value="credit">Кредит</option>
+    <option value="microloan">Микрозайм</option>
+    <option value="consultation">Консультация</option>
+  </select><br><br>
+
+  <!-- Комментарий -->
+  <label>Комментарий:</label><br>
+  <textarea name="comment" placeholder="Ваш комментарий"></textarea><br><br>
+
+  <button type="submit">Отправить</button>
+</form>
+
+</body>
+</html>
